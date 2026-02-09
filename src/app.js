@@ -19,7 +19,7 @@ window.onload = () => {
     const centerSuit = document.querySelector(".center-suit");
 
     // 4. Aplicar cambios
-    card.className = `poker-card ${randomSuit}`; // Cambia la clase para el color
+    //card.className = `poker-card ${randomSuit}`; // Cambia la clase para el color
     
     valueElements.forEach(el => el.textContent = randomValue);
     suitElements.forEach(el => el.textContent = symbols[randomSuit]);
@@ -29,7 +29,27 @@ window.onload = () => {
   // Ejecutar al cargar
   generateCard();
 
-  // Si tienes un botón en tu HTML con id "draw-btn"
+  
   const btn = document.querySelector("#draw-btn");
   if (btn) btn.addEventListener("click", generateCard);
+  
+  
+  const card = document.querySelector(".poker-card")
+  document.querySelector("#ancho").oninput = (e) => {
+  card.style.width = e.target.value + "px";
 };
+
+   document.querySelector("#alto").oninput = (e) => {
+  card.style.height = e.target.value + "px";
+};
+};
+
+
+//crear una ntrada de datos para el alto y otra para el ancho
+//crear una funcion que tome el valor de los inputs y cambie el tamaño de la carta
+//llamar a la funcion al hacer click en el boton
+//agregar los inputs al html
+//obterner los valores de los inputs dentro de la funcion
+
+
+

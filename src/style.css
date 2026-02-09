@@ -1,8 +1,8 @@
 @import "bootstrap/dist/css/bootstrap.min.css";
 /* Estilo de la carta */
 .poker-card {
-    width: 250px;
-    height: 350px;
+    width: 500px;
+    height: 450px;
     background: white;
     border-radius: 15px;
     position: relative;
@@ -16,6 +16,14 @@
 .center-suit { font-size: 100px; }
 .card-value { font-size: 30px; font-weight: bold; }
 
-/* Los colores que el script aplica vía clases */
-.hearts, .diamonds { color: red; }
-.spades, .clubs { color: black; }
+.hidden {
+    display: none; /* Esto quita el elemento del flujo de la página */
+}
+
+#inputs-container {
+    margin-top: 15px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    display: flex;
+    gap: 10px;
+}
